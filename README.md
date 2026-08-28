@@ -1,9 +1,9 @@
 <h1 align="center">👋 Hi there, I'm Ajit Nag</h1>
 
-<h3 align="center">M.Tech CSE @ IIIT Gwalior | ML & Computer Vision Enthusiast</h3>
+<h3 align="center">BS Data Sciencee IIT Madras|M.Tech CSE @ IIIT Gwalior | ML & Generative AI Enthusiast</h3>
 
 <p align="center">
-Building intelligent systems at the intersection of <b>NLP, Graph Learning, and Computer Vision</b>.
+Building intelligent systems at the intersection of <b>NLP, Generative AI, and Computer Vision</b>.
 </p>
 
 ---
