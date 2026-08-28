@@ -89,4 +89,6 @@ Building intelligent systems at the intersection of <b>NLP, Generative AI, and C
 
 ---
 
-<p align="center"><i>"Curious about how language and structure meet in machine learning."</i> ✨</p>
+<p align="center"><i>"The fact is that if you have not developed language, you simply don't have
+access to most of human experience, and if you don't have access to
+experience, then you're not going to be able to think properly."</i> ✨</p>
